@@ -14,7 +14,7 @@ from i18n_de import T, LD
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES = ["index.html", "about.html", "archive.html", "traces-of-motion.html", "beyond-the-frame.html",
-         "fake-fake.html", "beirat-bw.html", "confirmed.html", "unsubscribed.html"]
+         "fake-fake.html", "beirat-bw.html", "confirmed.html", "unsubscribed.html", "newsletter.html"]
 SITE = "https://87artspace.com/"
 norm = lambda s: re.sub(r"\s+", " ", html.unescape(s)).strip()
 TN = {norm(k): v for k, v in T.items()}

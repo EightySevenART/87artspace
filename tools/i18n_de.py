@@ -167,6 +167,9 @@ T = {
 "Paintings by Sante Muro next to the Beirat-BW banner and the seminar room":"Gemälde von Sante Muro neben dem Beirat-BW-Banner und dem Seminarraum",
 "Banner and seminar tables with yellow folders":"Banner und Seminartische mit gelben Mappen",
 "Standing tables and coffee bar by the window":"Stehtische und Kaffeebar am Fenster",
+# --- newsletter.html (direct sign-up page for Instagram)
+"Get invited – 87artspace":"Lassen Sie sich einladen – 87artspace",
+"Sign up for invitations to the vernissages at 87artspace, Stuttgart.":"Melden Sie sich für Einladungen zu den Vernissagen im 87artspace, Stuttgart, an.",
 # --- confirmed / unsubscribed
 "You're on the list – 87artspace":"Sie stehen auf der Liste – 87artspace",
 "Your sign-up for 87artspace vernissage invitations is confirmed.":"Ihre Anmeldung für die Vernissage-Einladungen von 87artspace ist bestätigt.",
