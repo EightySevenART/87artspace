@@ -257,4 +257,5 @@ T.update({
 "Guests at the opening around the benches":"Gäste bei der Vernissage rund um die Sitzbänke",
 "Guests at the opening in front of the paintings":"Gäste bei der Vernissage vor den Gemälden",
 "Guests at the opening by the street window":"Gäste bei der Vernissage am Schaufenster",
+"Guests on the benches at the opening, with a dog":"Gäste auf den Sitzbänken bei der Vernissage, mit Hund",
 })
